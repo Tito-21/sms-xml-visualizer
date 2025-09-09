@@ -6,9 +6,9 @@
 Enterprise-level fullstack application for processing Mobile Money (MoMo) SMS data in XML format. The system cleans and categorizes transaction data, stores it in a relational database, and provides a frontend interface for data analysis and visualization.
 
 **Team Members:**
-- [Tito] - [Tito-21] - [Role/Responsibilities]
-- [Member 2 Name] - [GitHub Username] - [Role/Responsibilities]
-- [Member 3 Name] - [GitHub Username] - [Role/Responsibilities]
+- Tito 
+- Amazing  Mkhonta (n.mkhonta)
+- Kevine
 
 ## Project Overview
 
